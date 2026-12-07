@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSafe | Security Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">CyberSafe</h2>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+    <a href="#dashboard-home" class="active">Dashboard</a>
+    <a href="#cyber-news">Cyber News</a>
+    <a href="#threat-explorer">Threat Explorer</a>
+    <a href="#url-checker">URL Checker</a>
+    <a href="#password-security">Password Security</a>
+    <a href="#security-awareness">Security Awareness</a>
+</nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+    <div class="topbar-title">
+        <h2>Security Dashboard</h2>
+        <p>Your Cybersecurity Command Center</p>
+    </div>
+
+    <div class="topbar-status">
+        <span class="status-dot"></span>
+        <span>System Online</span>
+    </div>
+
+</header>
+            <section class="welcome" id="dashboard-home">
+                                <h1>Cybersecurity Overview</h1>
+                <p>Stay informed. Stay protected.</p>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Cyber News</h3>
+                    <p>Latest Security Updates</p>
+                </div>
+
+                <div class="card">
+                    <h3>Threat Explorer</h3>
+                    <p>Explore Cyber Threats</p>
+                </div>
+
+                <div class="card">
+                    <h3>URL Checker</h3>
+                    <p>Check Suspicious Links</p>
+                </div>
+
+            </section>
+<!-- Cyber Threat Explorer -->
+<section class="threat-explorer" id="threat-explorer">
+
+    <h2>Cyber Threat Explorer</h2>
+    <p>Explore common cybersecurity threats.</p>
+
+    <div class="card">
+        <h3>Ransomware</h3>
+        <p>Malicious software that can lock access to files.</p>
+    </div>
+
+    <div class="card">
+        <h3>Phishing</h3>
+        <p>Fraudulent messages designed to steal sensitive information.</p>
+    </div>
+
+    <div class="card">
+        <h3>Malware</h3>
+        <p>Software designed to harm or disrupt devices.</p>
+    </div>
+
+    <div class="card">
+        <h3>Data Breach</h3>
+        <p>An incident where private information is exposed.</p>
+    </div>
+
+</section>
+<!-- Latest News -->
+<section class="news-section" id="cyber-news">
+
+    <h2>Latest Cybersecurity News</h2>
+
+    <div class="news-search">
+        <input
+            type="text"
+            id="newsSearch"
+            placeholder="Search cyber news..."
+        >
+    </div>
+
+    <div id="newsContainer">
+        <p>Loading cybersecurity news...</p>
+    </div>
+
+</section>
+    
+
+<!-- URL Safety Checker -->
+<section class="url-checker" id="url-checker">
+
+    <h2>URL Safety Checker</h2>
+
+    <p>Check a website address for known security threats.</p>
+
+    <div class="url-checker-box">
+
+        <input
+            type="url"
+            id="urlInput"
+            placeholder="Enter website URL (e.g. https://example.com)"
+        >
+
+        <button id="checkUrlBtn">
+            Check URL
+        </button>
+
+    </div>
+
+    <div id="urlResult">
+        Enter a website address to begin checking.
+    </div>
+
+    <small>
+        Note: No threat detected does not guarantee that a website is safe.
+    </small>
+
+</section>
+
+            
+<!-- Security Awareness Tips -->
+<section class="tips-section" id="security-awareness">
+
+    <h2>Security Awareness Tips</h2>
+
+    <p id="securityTip">
+        Never share your passwords or OTPs with anyone.
+    </p>
+
+    <button id="nextTipBtn">
+        Show Another Tip
+    </button>
+
+</section>
+
+<!-- Password Security Checker -->
+<section class="password-section" id="password-security">
+
+    <h2>Password Security Checker</h2>
+
+    <p>Check password strength locally on your device.</p>
+
+    <div class="password-box">
+
+        <input
+            type="password"
+            id="passwordInput"
+            placeholder="Enter a sample password"
+            autocomplete="off"
+        >
+
+        <button id="checkPasswordBtn">
+            Check Strength
+        </button>
+
+    </div>
+
+    <div id="passwordResult">
+        Your password strength will appear here.
+    </div>
+
+    <small>
+        Your password is checked in your browser and is not sent to our server.
+        Do not enter a real password you currently use.
+    </small>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
